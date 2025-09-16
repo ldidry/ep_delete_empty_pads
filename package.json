@@ -1,7 +1,7 @@
 {
     "name": "ep_delete_empty_pads",
     "version": "0.0.10",
-    "description": "Delete pads which were never edited [DO NOT UPGRADE IF Etherpad < 1.8.0]",
+    "description": "Delete pads which were never edited",
     "author": {
         "name": "Luc Didry",
         "email": "luc@didry.org",
@@ -9,7 +9,7 @@
     },
     "dependencies": {},
     "peerDependencies": {
-        "ep_etherpad-lite": ">=1.8.0"
+        "ep_etherpad-lite": ">=2.5.0"
     },
     "repository": {
         "type": "git",

@@ -3,8 +3,8 @@
         {
             "name": "ep_delete_empty_pads",
             "hooks": {
-                "expressCreateServer" : "ep_delete_empty_pads/index:deletePadsAtStart",
-                "userLeave" : "ep_delete_empty_pads/index:deletePadAtLeave"
+                "expressCreateServer" : "ep_delete_empty_pads/index",
+                "userLeave" : "ep_delete_empty_pads/index"
             }
         }
     ]
